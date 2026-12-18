@@ -1,0 +1,347 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#0b0c0f">
+  <meta name="description" content="Emelly Pedroso — desenvolvimento de SaaS, sites profissionais e soluções digitais.">
+
+  <title>Emelly Pedroso | Soluções Digitais</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head> 
+
+<body> 
+  <header class="header">
+    <nav class="nav container">
+      <a href="#inicio" class="logo">
+        <span class="logo-icon">EP</span>
+        EMELLY <span>PEDROSO</span>
+      </a>
+
+      <button class="menu-toggle" aria-label="Abrir menu"
+        aria-expanded="false" aria-controls="nav-links">
+        ☰
+      </button>
+
+      <div class="nav-links" id="nav-links">
+        <a href="#inicio">Início</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#servicos">Serviços</a>
+        <a href="#projetos">Projetos</a>
+        <a href="#contato">Contato</a>
+        <a href="#contato" class="nav-button">Vamos conversar ↗</a>
+      </div>
+    </nav>
+  </header>
+
+  <main>
+    <!-- INÍCIO -->
+    <section class="hero container" id="inicio">
+      <div class="hero-content reveal">
+        <p class="eyebrow">● DESENVOLVIMENTO & SOLUÇÕES DIGITAIS</p>
+
+        <h1>
+          Transformo ideias em
+          <span class="accent">produtos digitais.</span>
+        </h1>
+
+        <p class="hero-description">
+          Sou Emelly Pedroso. Crio SaaS e sites modernos para empresas
+          que querem crescer, otimizar processos e construir uma
+          presença digital forte.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#projetos" class="button primary">
+            Conheça meu trabalho ↘
+          </a>
+          <a href="#contato" class="button secondary">
+            Entre em contato ↗
+          </a>
+        </div>
+
+        <p class="hero-caption">
+          DESIGN COM INTENÇÃO. TECNOLOGIA COM PROPÓSITO.
+        </p>
+      </div>
+
+      <div class="hero-image reveal">
+        <div class="portrait">
+          <!-- Coloque sua foto em assets/emelly.jpg -->
+          <img
+            src="emelly.jpg.jpg"
+            alt="Foto de Emelly Pedroso"
+            onerror="this.style.display='none'; document.querySelector('.photo-placeholder').style.display='flex';"
+          >
+          <div class="photo-placeholder">
+            <span>EP</span>
+            <p>SUA FOTO AQUI</p>
+            <small>assets/emelly.jpg</small>
+          </div>
+        </div>
+
+        <div class="floating-card card-one">
+          <span class="accent">✳</span>
+          <div>
+            <strong>Ideia → Produto</strong>
+            <small>Construindo o próximo passo</small>
+          </div>
+        </div>
+
+        <div class="floating-card card-two">
+          <span class="status-dot"></span>
+          <div>
+            <strong>Soluções digitais</strong>
+            <small>Design, tecnologia e estratégia</small>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAIXA DE DESTAQUE -->
+    <div class="ticker">
+      <div class="container ticker-content">
+        <span>SAAS & PRODUTOS DIGITAIS</span>
+        <span>✳</span>
+        <span>WEBSITES PROFISSIONAIS</span>
+        <span>✳</span>
+        <span>TECNOLOGIA PARA NEGÓCIOS</span>
+      </div>
+    </div>
+
+    <!-- SOBRE -->
+    <section class="section container" id="sobre">
+      <p class="section-label">01 — SOBRE MIM</p>
+
+      <div class="about-grid">
+        <h2>
+          Tecnologia com propósito.
+          <span class="muted">Design com intenção.</span>
+        </h2>
+
+        <div class="about-text">
+          <p>
+            Sou Emelly Pedroso e desenvolvo soluções digitais que
+            conectam design, tecnologia e objetivos de negócio.
+          </p>
+          <p>
+            Meu foco é criar experiências intuitivas, sites profissionais
+            e sistemas SaaS pensados para resolver problemas reais
+            e gerar valor para empresas.
+          </p>
+          <a href="#servicos" class="text-link">
+            Conheça meus serviços ↗
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SERVIÇOS -->
+    <section class="section services-section" id="servicos">
+      <div class="container">
+        <p class="section-label">02 — COMO POSSO AJUDAR</p>
+
+        <div class="section-heading">
+          <h2>Soluções digitais para <span class="accent">ir além.</span></h2>
+          <p>
+            Tecnologia e criatividade para transformar necessidades
+            em experiências digitais funcionais.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-card reveal">
+            <span class="service-icon">⌘</span>
+            <span class="card-number">01 / 03</span>
+            <h3>Desenvolvimento de SaaS</h3>
+            <p>
+              Transformo ideias em plataformas, sistemas e produtos
+              digitais com foco em eficiência, escalabilidade
+              e experiência do usuário.
+            </p>
+            <a href="#contato" class="card-link" aria-label="Consultar sobre SaaS">↗</a>
+          </article>
+
+          <article class="service-card reveal">
+            <span class="service-icon">↗</span>
+            <span class="card-number">02 / 03</span>
+            <h3>Sites profissionais</h3>
+            <p>
+              Sites modernos, responsivos e estratégicos para
+              apresentar marcas, conquistar clientes e fortalecer
+              a presença digital das empresas.
+            </p>
+            <a href="#contato" class="card-link" aria-label="Consultar sobre sites">↗</a>
+          </article>
+
+          <article class="service-card reveal">
+            <span class="service-icon">✳</span>
+            <span class="card-number">03 / 03</span>
+            <h3>Soluções personalizadas</h3>
+            <p>
+              Ferramentas e experiências digitais adaptadas às
+              necessidades de cada negócio, priorizando usabilidade,
+              desempenho e resultados.
+            </p>
+            <a href="#contato" class="card-link" aria-label="Consultar sobre soluções personalizadas">↗</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- PROJETOS -->
+    <section class="section container" id="projetos">
+      <p class="section-label">03 — PORTFÓLIO</p>
+
+      <div class="section-heading">
+        <h2>Projetos que transformam <span class="muted">ideias em realidade.</span></h2>
+        <p>Conheça projetos, estudos e experiências digitais.</p>
+      </div>
+
+      <div class="projects-grid">
+        <article class="project-card project-feature reveal">
+          <div class="project-art dashboard-art">
+            <div class="dashboard">
+              <div class="dashboard-top">EP / DASHBOARD</div>
+              <div class="dashboard-content">
+                <div class="dashboard-sidebar"></div>
+                <div class="dashboard-main">
+                  <div class="fake-line"></div>
+                  <div class="fake-stats">
+                    <span></span><span></span><span></span>
+                  </div>
+                  <div class="fake-chart">
+                    <i></i><i></i><i></i><i></i><i></i><i></i><i></i>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <span class="art-label">SAAS / DASHBOARD</span>
+          </div>
+          <div class="project-info">
+            <div>
+              <span class="project-category">01 — SAAS</span>
+              <h3>Produto digital</h3>
+              <p>Espaço para apresentar seu sistema ou SaaS.</p>
+            </div>
+            <a href="#contato" class="project-link" aria-label="Consultar projeto Produto digital">↗</a>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-art website-art">
+            <div class="website-preview">
+              <small>STUDIO / 001</small>
+              <strong>LESS,<br><em>BUT BETTER.</em></strong>
+              <small>DESIGN WITH PURPOSE ↗</small>
+            </div>
+            <span class="art-label">WEB DESIGN</span>
+          </div>
+          <div class="project-info">
+            <div>
+              <span class="project-category">02 — WEBSITE</span>
+              <h3>Presença digital</h3>
+              <p>Espaço para um site institucional ou landing page.</p>
+            </div>
+            <a href="#contato" class="project-link" aria-label="Consultar projeto Presença digital">↗</a>
+          </div>
+        </article>
+
+        <article class="project-card reveal">
+          <div class="project-art platform-art">
+            <div class="platform-orb"></div>
+            <div class="platform-title">
+              <small>PLATAFORMA DIGITAL</small>
+              <strong>Conexões<br>que movem.</strong>
+            </div>
+            <span class="art-label">DIGITAL EXPERIENCE</span>
+          </div>
+          <div class="project-info">
+            <div>
+              <span class="project-category">03 — PLATAFORMA WEB</span>
+              <h3>Experiência digital</h3>
+              <p>Espaço para uma ferramenta personalizada.</p>
+            </div>
+            <a href="#contato" class="project-link" aria-label="Consultar projeto Experiência digital">↗</a>
+          </div>
+        </article>
+      </div>
+
+      <p class="disclaimer">
+        Os projetos acima são demonstrativos. Substitua-os pelos seus projetos reais.
+      </p>
+    </section>
+
+    <!-- DIFERENCIAIS -->
+    <section class="section principles-section">
+      <div class="container">
+        <p class="section-label">04 — MEU DIFERENCIAL</p>
+        <h2>
+          Mais do que código.<br>
+          <span class="muted">Soluções que fazem sentido.</span>
+        </h2>
+
+        <div class="principles-grid">
+          <div class="principle"><span>01</span><p>Design pensado<br>para pessoas.</p></div>
+          <div class="principle"><span>02</span><p>Tecnologia alinhada<br>ao negócio.</p></div>
+          <div class="principle"><span>03</span><p>Experiências rápidas<br>e responsivas.</p></div>
+          <div class="principle"><span>04</span><p>Soluções construídas<br>para evoluir.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTATO -->
+    <section class="section container" id="contato">
+      <div class="contact-panel reveal">
+        <p class="eyebrow">● VAMOS CONSTRUIR ALGO</p>
+
+        <h2>
+          Tem uma ideia?<br>
+          <span class="accent">Vamos tirar do papel.</span>
+        </h2>
+
+        <p>
+          Se você precisa de um site profissional, quer desenvolver
+          um SaaS ou tem uma ideia de produto digital, vamos conversar.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#" id="whatsapp-link" class="button primary">
+            Conversar pelo WhatsApp ↗
+          </a>
+          <a href="#" id="email-link" class="button secondary">
+            Enviar um e-mail ↗
+          </a>
+        </div>
+      </div>
+
+      <div class="social-links">
+        <span>VOCÊ TAMBÉM ME ENCONTRA EM</span>
+        <div>
+          <a href="#" data-social="instagram">Instagram ↗</a>
+          <a href="#" data-social="linkedin">LinkedIn ↗</a>
+          <a href="#" data-social="github">GitHub ↗</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-content">
+      <a href="#inicio" class="logo">
+        <span class="logo-icon">EP</span>
+        EMELLY <span>PEDROSO</span>
+      </a>
+
+      <p>CRIANDO SOLUÇÕES DIGITAIS COM PROPÓSITO.</p>
+      <span>© <span id="year"></span> EMELLY PEDROSO</span>
+    </div>
+  </footer>
+</body>
+</html>
